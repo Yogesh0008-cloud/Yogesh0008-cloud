@@ -37,10 +37,10 @@
 | Road Accident Risk Prediction | Project focused on predicting road accident risk from road, traffic, and weather features. | Python, Machine Learning, Flask, SQLite |
 | AI Attendance / Face Recognition | Attendance project using face-recognition concepts. | Python, Computer Vision |
 | Resume Flow | Resume-building project. | Project technologies vary by implementation |
-| Student Management System | Core PHP starter for student records with MySQL and PDO. | PHP, MySQL, PDO |
-| Inventory Management System | Core PHP starter for product records and inventory schema. | PHP, MySQL, PDO |
+| Student Management System | Student record CRUD application with server-side validation, CSRF protection, and PDO prepared statements. | Core PHP, MySQL, PDO |
+| Inventory Management System | Product CRUD, transactional stock-in/out, low-stock alerts, and stock movement history. | Core PHP, MySQL, PDO |
 
-*Some repositories are works in progress or starter projects; please check each repository for the current implementation.*
+*The two PHP projects are currently under development in a feature branch. See the pull request for the latest implementation; runtime and database integration testing are still pending.*
 
 ## Achievements
 
